@@ -1,12 +1,6 @@
-# tienda_online
-
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
+🛍️ Tienda Online - Aplicación Móvil con Sockets TCP
+Aplicación móvil desarrollada en Flutter que implementa comunicación mediante Sockets TCP con un servidor remoto desarrollado en Python, desplegado en la nube (Railway).
+A few resources to geyou started if this is your first Flutter project:
 
 - [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
 - [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
